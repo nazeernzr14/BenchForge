@@ -1,0 +1,13 @@
+[source_repository]
+name = "Click"
+url = "https://github.com/pallets/click.git"
+release_tag = "8.5.1"
+base_commit = "cf19179e8e2fd54c601378cec9e0d21bb12b6fb1"
+local_path = "workspace/click"
+test_command = ["{python}", "-m", "pytest", "-q"]
+
+[benchmark]
+target_tasks = 5
+task_scope = "feature_development"
+validation_framework = "Harbor"
+harbor_version = "0.25.0"

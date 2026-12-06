@@ -1,0 +1,11 @@
+.venv/
+.click-venv/
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.env
+.env.*
+workspace/click/
+build/
+dist/
